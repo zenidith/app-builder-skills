@@ -25,6 +25,8 @@ Battle-tested skills for indie app builders: from picking your niche to automate
 - **automated-seo-pipeline** – End-to-end SEO content creation and distribution
 - **aso-seo-crossref** – Join App Store and Google keyword data for unified optimization
 - **google-play-aso** – Google Play listing optimization: title, short and full description, feature graphic, store listing experiments
+- **[google-play-listing-experiments](seo/google-play-listing-experiments/SKILL.md)** – Plan Google Play conversion tests, choose sensitivity, interpret results, and log decisions
+- **[japan-app-store-insights](seo/japan-app-store-insights/SKILL.md)** – Research Japanese App Store terms, draft localized metadata and screenshots, and track evidence
 
 ## How to Use
 
