@@ -64,6 +64,23 @@ Column names vary by tool version; map by meaning. Put the source and date in `n
 Volumes differ between tools for the same keyword, sometimes by 3x. Don't mix tools in one
 column without saying so in `note`. Store country and Google country may differ too; state both.
 
+### Optional offline input check
+
+After mapping the export to the input template, run this from the skill folder:
+
+```sh
+python3 scripts/validate_keywords.py templates/input-keywords-template.csv --site myapp
+```
+
+For your own export, substitute the CSV path and pass one `--site` for each
+exact `csv_site` value in your apps file. The script checks for `site` and
+`keyword` columns, row shape, non-blank site/keyword cells, and that all
+expected sites have keyword rows. Optional metrics can be blank. It reports
+problems without changing the input and needs no dependencies or accounts.
+It does not validate the meaning or accuracy of keyword metrics.
+
+Run the offline tests with `python3 -m unittest discover -s scripts`.
+
 ## Procedure
 
 **Step 0 — Check the inputs.** Read the apps file and the CSV. Confirm each app's CSV `site` value
