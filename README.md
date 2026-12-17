@@ -44,6 +44,24 @@ Open the `SKILL.md` file and follow the step-by-step instructions. Most skills i
 - Step-by-step procedure
 - Templates and examples
 
+### Try the keyword CSV checker offline
+
+From the repository root, run with Python 3:
+
+```sh
+python3 seo/aso-seo-crossref/scripts/validate_keywords.py \
+  seo/aso-seo-crossref/templates/input-keywords-template.csv --site myapp
+```
+
+It should print `OK: 2 keyword row(s) across 1 expected site(s).` No Astro
+account, API key, or dependencies are needed for this check. To try your own
+mapped export, pass its path and repeat `--site` for each exact `csv_site` in
+your app configuration. The checker validates input structure, not keyword
+metrics. The full [ASO × SEO workflow](seo/aso-seo-crossref/SKILL.md) is separate.
+
+Found a confusing step or an input the checker gets wrong? See
+[how to report it](CONTRIBUTING.md).
+
 ## Coming Soon
 
 - **programmatic-seo-pages** – Generate SEO landing pages at scale
